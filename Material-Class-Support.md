@@ -3,6 +3,7 @@ This is a table of the current support for various material class types in the B
 | Class | Supported | Notes |
 |-------|-----------|-------|
 | ColorModifier | ✅ |
+| Combiner | ✅ |
 | ConstantColor | ✅ |
 | Cubemap | ✅ |
 | FadeColor |  ⛔ |
@@ -21,5 +22,5 @@ This is a table of the current support for various material class types in the B
 | TexScaler | ✅ |
 | Texture | ✅ |
 | UTexOscillatorTriggered| ⛔ |
-| VariableTexPanner| ⛔ |
+| VariableTexPanner| ✅ |
 | VertexColor | ✅ |

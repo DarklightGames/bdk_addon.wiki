@@ -1,3 +1,5 @@
+This is a table of the current support for various material class types in the BDK.
+
 | Class | Supported | Notes |
 |-------|-----------|-------|
 | ColorModifier | ✅ |

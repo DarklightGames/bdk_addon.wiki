@@ -9,7 +9,6 @@
 | MaterialSwitch | ⛔ |
 | OpacityModifier | ⛔ |
 | Shader | ✅ |
-| ShadowBitmapMaterial |  ⛔ |
 | TexCoordSource | ✅ |
 | TexEnvMap | ✅ |
 | TexMatrix | ⛔ |

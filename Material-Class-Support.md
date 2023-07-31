@@ -16,11 +16,11 @@ This is a table of the current support for various material class types in the B
 | TexEnvMap | ✅ |
 | TexMatrix | ⛔ |
 | TexOscillator | ✅ |
+| TexOscillatorTriggered| ⛔ |
 | TexPanner | ✅ |
 | TexPannerTriggered | ⛔ |
 | TexRotator | ✅ |
 | TexScaler | ✅ |
 | Texture | ✅ |
-| UTexOscillatorTriggered| ⛔ |
 | VariableTexPanner| ✅ |
 | VertexColor | ✅ |

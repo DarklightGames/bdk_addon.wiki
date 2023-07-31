@@ -6,7 +6,7 @@ This is a table of the current support for various material class types in the B
 | Combiner | ✅ |
 | ConstantColor | ✅ |
 | Cubemap | ✅ |
-| FadeColor |  ⛔ |
+| FadeColor |  ✅ |
 | FinalBlend    | ✅ |
 | MaterialSequence | ⛔ |
 | MaterialSwitch | ⛔ |

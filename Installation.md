@@ -19,7 +19,6 @@ The BDK requires a custom fork of Blender for it's full functionality.
 3. Navigate to the `Get Extensions` tab.
 4. Search for the `Unreal PSK/PSA (.psk/psa)` extension and install it.
 
-
 ### Installing the BDK Add-on
 There are two ways to install the BDK add-on. The recommended way is to install from disk using the archive found in the latest release. The other is intended for power users familiar with Git that want to be directly plugged into the latest development version.
 

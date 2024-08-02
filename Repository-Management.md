@@ -15,12 +15,24 @@ Some packages can be excluded from the asset building process. For example, map 
 A game may already be configured with pre-existing rules based on a default configuration file in the root directory (`bdk-default.json`).
 
 ## Example 1: Excluding packages based on extension
-For this example, we want to 
+For this example, we want to exclude a package based on its extension. In this case, the audio packages for the game in question are `.usx` files, so we want to exclude all packages with this extension.
 
 1. Click the `+` button next to the rule list.
 2. Under `Type`, select `Exclude`.
-3. Under `Pattern`, enter `*.rom`. (Note that the pattern matching rules are those used in [fnmatch](https://docs.python.org/3/library/fnmatch.html)).
+3. Under `Pattern`, enter `*.usx`. (Note that the pattern matching rules are those used in [fnmatch](https://docs.python.org/3/library/fnmatch.html)).
 4. Click `OK`.
+
+## Example 2: Storing assets outside the default asset directory
+This is recommended for projects whose levels have populated `myLevel` packages. By default, all assets will end up in the common asset pool. With `myLevel` packages, these cannot be referenced outside the context of the map being run, so we want them to be *excluded* from the common asset pool so that their assets are not accidentally linked while working on another map.
+
+In this example, we will make sure that all `*.rom` files are still built, but stored in a separate directory.
+
+1. Click the `+` button next to the rule list.
+2. Under `Type`, select `Set Asset Directory`.
+3. Enter `./maps`.
+4. Click `OK`.
+
+When built, these assets will now be outside of the common asset pool, but will be stored in the `<GameDirectory>/.bdk/<RepositoryId>/maps` folder.
 
 # Build Assets
 

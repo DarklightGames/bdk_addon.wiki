@@ -5,7 +5,7 @@ This page will guide you through the basic setup steps in order to start using t
 
 # Instructions
 
-The BDK requires a custom fork of Blender for it's full functionality. This is installed using an installer pro
+The BDK requires a custom fork of Blender for it's full functionality.
 
 ## Install BDK (Blender)
 

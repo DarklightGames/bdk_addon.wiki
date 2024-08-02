@@ -24,9 +24,9 @@ The BDK requires a custom fork of Blender for it's full functionality. This is i
 There are two ways to install the BDK add-on. The recommended way is to install from disk using the archive found in the latest release. The other is intended for power users familiar with Git that want to be directly plugged into the latest development version.
 
 #### Option 1: Install from Disk (Recommended)
-1. Download the latest `bdk_addon-<...>.zip` from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest).
+1. Download the latest add-on archive (i.e., `bdk_addon-<...>.zip`) from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest).
 2. Click the `v` icon in the top right of the `Get Extensions` tab and select `Install from Disk...`.
-3. Navigate to and select the `bdk_addon-<...>.zip` that you just downloaded and press `Install from Disk`.
+3. Navigate to and select the add-on archive that you just downloaded and press `Install from Disk`.
 
 #### Option 2: Install from Git repository (Advanced users)
 1. Create a new empty directory somewhere on disk (e.g. `C:\dev\bdk-extensions`).

@@ -44,3 +44,7 @@ Building the assets is the final step to getting your game's assets into the BDK
 4. Press the `Build Assets` button.
 
 Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built.
+
+# Using Repository Assets
+
+To view and use the newly built assets, open an `Asset Browser` editor in the BDK (Blender). You can then drag & drop the assets into your scene!

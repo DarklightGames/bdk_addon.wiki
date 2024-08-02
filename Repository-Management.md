@@ -12,7 +12,7 @@ The repository management tools in the add-on's preferences give you the ability
 # Repository Rules
 Some packages can be excluded from the asset building process. For example, map packages, audio packages etc. You can exclude these packages using "rules".
 
-A game may already be configured with pre-existing rules based on a default configuration file in the root directory (`bdk-default.json`), in which case you can skip to the Build Assets section.
+A game may already be configured with pre-existing rules based on a default configuration file in the root directory (`bdk-default.json`), in which case you can skip to the [Build Assets](#build-assets) section.
 
 ## Example 1: Excluding packages based on extension
 For this example, we want to exclude a package based on its extension. In this case, the audio packages for the game in question are `.usx` files, so we want to exclude all packages with this extension.

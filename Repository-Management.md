@@ -1,5 +1,7 @@
 In order to use your game's assets within the BDK (Blender), the assets must be converted to an asset library.
 
+The repository management tools in the add-on's preferences give you the ability to automatically create these assets and keep them up to date.
+
 # Create a Repository
 1. Navigate to the `Add-ons` tab in the `Preferences` dialog.
 2. Locate the `Unreal BDK` addon and press the `>` arrow to expand the add-ons preferences.

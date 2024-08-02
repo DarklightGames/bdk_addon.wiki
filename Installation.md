@@ -39,7 +39,7 @@ git clone https://github.com/DarklightGames/bdk_addon.git
 
 2. In the BDK, in the `Get Extensions` tab, click the `Repositories` button in the top right.
 3. Press the `+` button and select `Add Local Repository`.
-4. Check the `Custom Directory` checkbox and input the directory that you made earlier.
+4. Check the `Custom Directory` checkbox and enter `C:\dev\bdk-extensions`.
 5. Click `Create`.
 6. Navigate to the `Add-ons` tab.
 7. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.

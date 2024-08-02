@@ -36,11 +36,11 @@ When built, these assets will now be outside of the common asset pool, but will 
 
 # Build Assets
 
-Building the assets is the final step to getting your game's assets into the BDK (Blender). Building assets can be done 
+Building the assets is the final step to getting your game's assets into the BDK (Blender).
 
 1. Navigate to the `Unreal BDK` add-on preferences.
 2. Select the repository for which you want to build assets.
 3. Press the `Scan` button.
 4. Press the `Build Assets` button.
 
-Note that this process can take quite a while depending on the number and size of the packages that need to be built.
+Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built.

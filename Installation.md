@@ -14,7 +14,7 @@ The BDK requires a custom fork of Blender for it's full functionality.
 
 ## Install Extensions
 
-1. Run the BDK.
+1. Run the BDK (Blender).
 2. Open the `Preferences` dialog by navigating to `Edit` > `Preferences...` or press <kbd>Ctrl</kbd>+<kbd>,</kbd>.
 3. Navigate to the `Get Extensions` tab.
 4. Search for the `Unreal PSK/PSA (.psk/psa)` extension and install it.
@@ -46,3 +46,9 @@ git clone https://github.com/DarklightGames/bdk_addon.git
 Now, when you want to get the latest development version of the add-on, you can simply do a `git pull` on the repository.
 
 After this, to update the add-on while running the BDK (Blender), you can run the `Reload Scripts` operator. Otherwise, the next time you launch the BDK (Blender), the latest add-on will be loaded.
+
+# Next Steps
+
+Now that the BDK program and required add-ons are installed, the next step is to turn your game's assets into assets usable by Blender.
+
+You can learn about how to do that at the [[Repository Management]] guide.

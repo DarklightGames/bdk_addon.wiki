@@ -5,14 +5,12 @@ This page will guide you through the basic setup steps in order to start using t
 
 # Instructions
 
-## Install BDK.
+The BDK requires a custom fork of Blender for it's full functionality. This is installed using an installer pro
 
-The BDK requires a custom fork of Blender in order to use all of its functionality. Note that the BDK will not conflict with other Blender installs you might already have installed.
+## Install BDK (Blender)
 
 1. Download the BDK installer from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest) (e.g., `bdk-4.2-git20240802.e2c36c31e6d1-windows64.msi`)
 2. Run the installer program to install the BDK.
-
-If you need to upgrade the BDK at a later date, you can simply run the latest installer release and it will update the existing install.
 
 ## Install Extensions
 
@@ -43,5 +41,9 @@ git clone https://github.com/DarklightGames/bdk_addon.git
 4. Press the `+` button and select `Add Local Repository`.
 5. Check the `Custom Directory` checkbox and input the directory that you made earlier.
 6. Click `Create`.
-6. Navigate to the `Add-ons` tab.
-7. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.
+7. Navigate to the `Add-ons` tab.
+8. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.
+
+Now, when you want to get the latest development version of the add-on, you can simply do a `git pull` on the repository.
+
+After this, to update the add-on while running the BDK (Blender), you can run the `Reload Scripts` operator. Otherwise, the next time you launch the BDK (Blender), the latest add-on will be loaded.

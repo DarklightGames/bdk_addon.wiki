@@ -23,12 +23,25 @@ If you need to upgrade the BDK at a later date, you can simply run the latest in
 
 
 ### Installing the BDK Add-on
-There are two ways to install the BDK add-on. The recommended way is to install from the .zip file in the latest release. The other is intended for power users, familiar with Git, that want to be directly plugged into the latest development version.
+There are two ways to install the BDK add-on. The recommended way is to install from disk using the archive found in the latest release. The other is intended for power users familiar with Git that want to be directly plugged into the latest development version.
 
-#### Option 1: Install from Disk
+#### Option 1: Install from Disk (Recommended)
 1. Download the latest `bdk_addon-<...>.zip` from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest).
 2. Click the `v` icon in the top right of the `Get Extensions` tab and select `Install from Disk...`.
-3. Navigate to the `bdk_addon-<...>.zip` that you just downloaded and press `Install from Disk`.
+3. Navigate to and select the `bdk_addon-<...>.zip` that you just downloaded and press `Install from Disk`.
 
-### Option 2: Install from Git repository (Advanced users)
-1. Clone 
+#### Option 2: Install from Git repository (Advanced users)
+1. Create a new empty directory somewhere on disk (e.g. `C:\dev\bdk-extensions`).
+2. Open a new `Command Prompt` and execute the following:
+
+```
+cd /D C:\dev\bdk-extensions
+git clone https://github.com/DarklightGames/bdk_addon.git
+```
+
+3. In the BDK, in the `Get Extensions` tab, click the `Repositories` button in the top right.
+4. Press the `+` button and select `Add Local Repository`.
+5. Check the `Custom Directory` checkbox and input the directory that you made earlier.
+6. Click `Create`.
+6. Navigate to the `Add-ons` tab.
+7. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.

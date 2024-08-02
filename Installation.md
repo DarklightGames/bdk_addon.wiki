@@ -29,20 +29,20 @@ There are two ways to install the BDK add-on. The recommended way is to install 
 3. Navigate to and select the add-on archive that you just downloaded and press `Install from Disk`.
 
 #### Option 2: Install from Git repository (Advanced users)
-1. Create a new empty directory somewhere on disk (e.g. `C:\dev\bdk-extensions`).
-2. Open a new `Command Prompt` and execute the following:
+1. Open a new `Command Prompt` and execute the following:
 
 ```
+mkdir C:\dev\bdk-extensions
 cd /D C:\dev\bdk-extensions
 git clone https://github.com/DarklightGames/bdk_addon.git
 ```
 
-3. In the BDK, in the `Get Extensions` tab, click the `Repositories` button in the top right.
-4. Press the `+` button and select `Add Local Repository`.
-5. Check the `Custom Directory` checkbox and input the directory that you made earlier.
-6. Click `Create`.
-7. Navigate to the `Add-ons` tab.
-8. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.
+2. In the BDK, in the `Get Extensions` tab, click the `Repositories` button in the top right.
+3. Press the `+` button and select `Add Local Repository`.
+4. Check the `Custom Directory` checkbox and input the directory that you made earlier.
+5. Click `Create`.
+6. Navigate to the `Add-ons` tab.
+7. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.
 
 Now, when you want to get the latest development version of the add-on, you can simply do a `git pull` on the repository.
 

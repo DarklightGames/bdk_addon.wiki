@@ -4,9 +4,9 @@ The repository management tools in the add-on's preferences give you the ability
 
 # Create a Repository
 1. Navigate to the `Add-ons` tab in the `Preferences` dialog.
-2. Locate the `Unreal BDK` addon and press the `>` arrow to expand the add-ons preferences.
-3. In the `Repositories` section, press the `+` button and select `Create Repository`.
-4. Press the folder button next to `Game Directory` and navigate to the root directory of your Unreal 1 or 2 games (i.e., the parent folder of the game's `System` folder).
+2. Locate the `Unreal BDK` addon and click the `>` arrow to expand the add-ons preferences.
+3. In the `Repositories` section, click the `+` button and select `Create Repository`.
+4. Click the folder button next to `Game Directory` and navigate to the root directory of your Unreal 1 or 2 game (i.e., the parent folder of the game's `System` folder).
 5. If you are creating a repository for a mod (e.g., a total conversion mod like Darkest Hour: Europe '44-'45), input the name of the mod folder under `Mod`. (i.e., `DarkestHourDev`, `MareNostrum`).
 
 # Repository Rules
@@ -40,8 +40,8 @@ Building the assets is the final step to getting your game's assets into the BDK
 
 1. Navigate to the `Unreal BDK` add-on preferences.
 2. Select the repository for which you want to build assets.
-3. Press the `Scan` button.
-4. Press the `Build Assets` button.
+3. Click the `Scan` button.
+4. Click the `Build Assets` button.
 
 Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built.
 

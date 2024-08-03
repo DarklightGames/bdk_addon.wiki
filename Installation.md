@@ -38,6 +38,7 @@ mklink /D bdk_addon C:\dev\bdk\repositories\bdk_addon\bdk_addon
 
 2. In the BDK, in the `Get Extensions` tab, click the `Repositories` button in the top right.
 3. Press the `+` button and select `Add Local Repository`.
+4. For the `Name`, enter `BDK` (optional).
 4. Check the `Custom Directory` checkbox and enter `C:\dev\bdk\addons`.
 5. Click `Create`.
 6. Navigate to the `Add-ons` tab.
@@ -45,7 +46,7 @@ mklink /D bdk_addon C:\dev\bdk\repositories\bdk_addon\bdk_addon
 
 Now, when you want to get the latest development version of the add-on, you can simply do a `git pull` on the repository.
 
-After this, to update the add-on while running the BDK (Blender), you can run the `Reload Scripts` operator. Otherwise, the next time you launch the BDK (Blender), the latest add-on will be loaded.
+After this, to update the add-on while running the BDK (Blender), you can run the `Reload Scripts` operator. Alternatively, the next time you launch the BDK (Blender), the latest add-on will be loaded.
 
 # Next Steps
 

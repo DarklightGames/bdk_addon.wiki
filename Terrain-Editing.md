@@ -6,6 +6,12 @@ This guide provides instructions on some of the basic functionality of terrain e
 
 # Creating a TerrainInfo
 
-From any 3D Viewport:
+In any 3D Viewport, press <kbd>Shift</kbd>+<kbd>A</kbd> and select to `BDK` > `TerrainInfo`. Here you can choose the resolution and the dimensions of the terrain.
 
-1. In any 3D Viewport, press <kbd>Shift</kbd>+<kbd>A</kbd> and select to `BDK` > `TerrainInfo`.
+## Sculpting Terrain
+
+`TerrainInfo` objects in Blender are simply normal Mesh objects, and can be sculpted as you would any other mesh. The most common way to edit terrain is in `Sculpt Mode`.
+
+Note, however, that by default, the vertices of the terrain are not constrained to only moving in the Z (up & down) direction.
+
+With the new Terrain Info object selected, in any 3D Viewport, on the right-hand vertical tab list, click `BDK`. This will show the advanced terrain editing 

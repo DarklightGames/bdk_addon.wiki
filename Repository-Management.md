@@ -29,8 +29,9 @@ In this example, we will make sure that all `*.rom` files are still built, but s
 
 1. Click the `+` button next to the rule list.
 2. Under `Type`, select `Set Asset Directory`.
-3. Enter `./maps`.
-4. Click `OK`.
+3. Under `Pattern`, input `*.rom`.
+4. Under `Asset Directory`, input `./maps`. Note that relative paths are stored relative to the repository directory.
+5. Click `OK`.
 
 When built, these assets will now be outside of the common asset pool, but will be stored in the `<GameDirectory>/.bdk/<RepositoryId>/maps` folder.
 

@@ -16,6 +16,4 @@ Keep in mind that faces created by brushes within asset instances will be marked
 
 ## Build Order Property
 
-When copying brushes from the BDK to UnrealEd, the brush order is preserved and appended to the end of the brush list in the map.
-
 When copying brushes from UnrealEd to the BDK, the `Build Order` property (found in the `Brush` > `Advanced` panel) is used to preserve the original brush order from the T3D contents. This is necessary because objects within Blender collections are stored unpredictably. Generally, you should not edit or use this property for new maps; it's only for matching the build order of the imported map.

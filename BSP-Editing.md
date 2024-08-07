@@ -6,6 +6,10 @@ The brush build order is determined by the the scene hierarchy as it appears in 
 
 As a result, the most effective way to control the build order is through the use of collections, as these can be easily re-ordered and grouped together in logical ways. As an added benefit, keeping brushes in logically grouped collections makes them easier to work with.
 
+![image](https://github.com/user-attachments/assets/30eed430-0e6a-46d7-a68f-448c70ec904d)
+
+In the example above, a `House 2` is divided up into its main addition brushes (the outside shape of the house), followed by the subtraction brushes for the rooms and doors of each floor.
+
 ## Asset Instances
 
 Asset instances are treated as normal collections, and any brushes within them will be included in the BSP build.

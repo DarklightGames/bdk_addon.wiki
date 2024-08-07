@@ -39,8 +39,6 @@ When built, these assets will now be outside of the common asset pool, but will 
 
 Building the assets is the final step to getting your game's assets into the BDK (Blender).
 
-> IMPORTANT: Before building an asset library for the first time, make sure to manually save the preferences by clicking the `≡` button in the bottom left of the `Preferences` dialog and click `Save Preferences`.
-
 1. Navigate to the `Unreal BDK` add-on preferences.
 2. Select the repository for which you want to build assets.
 3. Click the `Scan` button.

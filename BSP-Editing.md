@@ -2,9 +2,13 @@
 
 In contrast to UnrealEd, the BDK allows fine-grained control over the BSP brush build order in a way that's easy to modify and reason about.
 
-The brush build order is determined by the the scene hierarchy as it appears in the Outliner, evaluated from the top down. A notable exception to this rule is that sibling objects (i.e., objects within the same collection and same "scene depth") are evaluated in an unpredictable order.
+The brush build order is determined by the the scene hierarchy as it appears in the Outliner, evaluated from the top down.
 
-As a result, the most effective way to control the build order is through the use of collections, as these can be easily re-ordered and grouped together in logical ways. As an added benefit, keeping brushes in logically grouped collections makes them easier to work with.
+A notable exception to this rule is that sibling objects (i.e., objects within the same collection and same "scene depth") are evaluated in an unpredictable order.
+
+The most effective way to control the build order is through the use of collections, as these can be easily re-ordered and grouped together in logical ways. In addition, objects hierarchies are also evaluated in a top-down manner, so parent objects are evaluated before their children.
+
+As an added benefit, keeping brushes in logically grouped collections and object hierarchies makes them easier to work with.
 
 ![image](https://github.com/user-attachments/assets/30eed430-0e6a-46d7-a68f-448c70ec904d)
 

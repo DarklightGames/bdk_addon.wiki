@@ -1,4 +1,6 @@
-The BDK provides a way to create and edit CSG brushes, build level geometry, and texture level geometry.
+The BDK provides a way to create and edit CSG brushes, as well as building and texturing the resulting level geometry.
+
+Note that at this time, light building is not yet supported, though is planned for a later date.
 
 # Creating Brushes
 In order to add a BSP brush. Press <kbd>Shift</kbd>+<kbd>A</kbd> in the 3D Viewport, and navigate to `BDK` > `BSP Brush`.

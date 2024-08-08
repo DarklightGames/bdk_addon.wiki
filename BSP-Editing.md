@@ -20,7 +20,7 @@ Just like UnrealEd, in order to see the build level geometry, you must run a com
 
 This will create a `Level` mesh object that will be used and re-used on subsequent builds.
 
-Note that at the moment, 
+> Note that at the moment, Lighting is not supported in the BDK, although it is planned.
 
 # Build Order
 

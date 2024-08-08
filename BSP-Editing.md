@@ -1,3 +1,18 @@
+# Adding Brushes
+In order to add a BSP brush. Press <kbd>Shift</kbd>+<kbd>A</kbd> in the 3D Viewport and 
+
+## Converting Meshes to Brushes
+
+It is possible to 
+
+# Building the Level
+
+Just like UnrealEd, in order to see the build level geometry, you must run a command to build it. This is done by executing the `Build Level` operator (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>).
+
+This will create a `Level` mesh object that will be used and re-used 
+
+![image](https://github.com/user-attachments/assets/2cf3888e-3ae6-4e2a-9846-f119d332de01)
+
 # Build Order
 
 In contrast to UnrealEd, the BDK allows fine-grained control over the BSP brush build order in a way that's easy to modify and reason about.

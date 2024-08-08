@@ -1,17 +1,24 @@
-# Adding Brushes
-In order to add a BSP brush. Press <kbd>Shift</kbd>+<kbd>A</kbd> in the 3D Viewport and 
+The BDK provides a way to create and edit CSG brushes, build level geometry, and texture level geometry.
+
+# Creating Brushes
+In order to add a BSP brush. Press <kbd>Shift</kbd>+<kbd>A</kbd> in the 3D Viewport, and navigate to `BDK` > `BSP Brush`.
+
+From the `Brush` panel in the `BDK` tab in the [Sidebar](https://docs.blender.org/manual/en/latest/interface/window_system/regions.html#sidebar), you can select the `CSG Operation`, as well as any `Poly Flags` that you want to be applied to the brush.
+
+The brush objects are simply normal Blender meshes, so their shape can be edited like any other mesh.
 
 ## Converting Meshes to Brushes
-
-It is possible to 
+Another useful but less common method for creating brushes is to create one from an existing Mesh object. You can do this by selected an existing mesh object and executing the `Convert to BSP Brush` operator. The will convert the mesh to a brush and preserve the texturing of the mesh as best it can.
 
 # Building the Level
 
 Just like UnrealEd, in order to see the build level geometry, you must run a command to build it. This is done by executing the `Build Level` operator (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd>).
 
-This will create a `Level` mesh object that will be used and re-used 
-
 ![image](https://github.com/user-attachments/assets/2cf3888e-3ae6-4e2a-9846-f119d332de01)
+
+This will create a `Level` mesh object that will be used and re-used on subsequent builds.
+
+Note that at the moment, 
 
 # Build Order
 

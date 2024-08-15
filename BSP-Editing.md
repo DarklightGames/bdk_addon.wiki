@@ -1,3 +1,5 @@
+> NOTE: This document is incomplete. More information will be added soon.
+
 The BDK provides a way to create and edit CSG brushes, as well as building and texturing the resulting level geometry.
 
 Note that at this time, light building is not yet supported, though is planned for a later date.

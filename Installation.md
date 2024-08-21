@@ -33,6 +33,7 @@ There are two ways to install the BDK add-on. The recommended way is to install 
 ```
 git clone https://github.com/DarklightGames/bdk_addon.git C:\dev\bdk\repositories
 mkdir C:\dev\bdk\addons
+cd C:\dev\bdk\addons
 mklink /D bdk_addon C:\dev\bdk\repositories\bdk_addon\bdk_addon
 ```
 

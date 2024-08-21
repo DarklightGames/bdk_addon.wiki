@@ -31,7 +31,7 @@ There are two ways to install the BDK add-on. The recommended way is to install 
 1. Open a new `Command Prompt` in Administrator Mode and execute the following:
 
 ```
-git clone https://github.com/DarklightGames/bdk_addon.git C:\dev\bdk\repositories
+git clone https://github.com/DarklightGames/bdk_addon.git C:\dev\bdk\repositories\bdk_addon
 mkdir C:\dev\bdk\addons
 cd C:\dev\bdk\addons
 mklink /D bdk_addon C:\dev\bdk\repositories\bdk_addon\bdk_addon

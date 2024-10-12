@@ -9,7 +9,7 @@ The BDK requires a custom fork of Blender for it's full functionality.
 
 ## Install BDK (Blender)
 
-1. Download the BDK installer from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest) (e.g., `bdk-4.2-git20240802.e2c36c31e6d1-windows64.msi`)
+1. Download the BDK installer from the [here](https://github.com/DarklightGames/bdk_addon/releases/download/v1.0.0/bdk-4.2.1-git20240802.e2c36c31e6d1-windows64.msi).
 2. Run the installer program to install the BDK.
 
 ## Install Extensions

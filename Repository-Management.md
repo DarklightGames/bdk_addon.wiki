@@ -1,4 +1,4 @@
-In order to use your game's assets within the BDK (Blender), the assets must be converted to an asset library.
+In order to use your game's assets within Blender, the assets must be converted to an asset library.
 
 The repository management tools in the add-on's preferences give you the ability to automatically create these assets and keep them up to date.
 
@@ -37,7 +37,7 @@ When built, these assets will now be outside of the common asset pool, but will 
 
 # Build Assets
 
-Building the assets is the final step to getting your game's assets into the BDK (Blender).
+Building the assets is the final step to getting your game's assets into Blender.
 
 Before continuing, make sure you have an adequate amount of disk space free on the drive that your game folder is located.
 
@@ -50,4 +50,4 @@ Note that this process can take quite a while depending on your computer specs a
 
 # Using Repository Assets
 
-To view and use the newly built assets, open an `Asset Browser` editor in the BDK (Blender). You can then drag & drop the assets into your scene!
+To view and use the newly built assets, open an `Asset Browser` editor in Blender. You can then drag & drop the assets into your scene!

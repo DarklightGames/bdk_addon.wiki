@@ -1,7 +1,7 @@
 This page will guide you through the basic setup steps in order to start using the BDK.
 
 # Prerequisites
-* Windows 10 or higher
+* Windows 10+ or Linux
 
 # Instructions
 

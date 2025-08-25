@@ -7,7 +7,7 @@ The repository management tools in the add-on's preferences give you the ability
 2. Locate the `Unreal BDK` addon and click the `>` arrow to expand the add-ons preferences.
 3. In the `Repositories` section, click the `+` button and select `Create Repository`.
 4. Click the folder button next to `Game Directory` and navigate to the root directory of your Unreal 1 or 2 game (i.e., the parent folder of the game's `System` folder).
-5. If you are creating a repository for a mod (e.g., a total conversion mod like Darkest Hour: Europe '44-'45), input the name of the mod folder under `Mod`. (i.e., `DarkestHourDev`, `MareNostrum`).
+5. If you are creating a repository for a mod (e.g., a total conversion mod like Darkest Hour: Europe '44-'45), input the name of the mod folder under `Mod`. (i.e., `DarkestHour`, `MareNostrum`).
 
 # Repository Rules
 Some packages can be excluded from the asset building process. For example, map packages, audio packages etc. You can exclude these packages using "rules".

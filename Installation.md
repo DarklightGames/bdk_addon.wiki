@@ -26,6 +26,12 @@ cd C:\dev\bdk\addons
 mklink /D bdk_addon C:\dev\bdk\repositories\bdk_addon\bdk_addon
 ```
 
+```bash
+git clone https://github.com/DarklightGames/bdk_addon.git ~/bdk/repositories/bdk_addon
+mkdir ~/bdk/addons
+ln -s ~/bdk/repositories/bdk_addon/bdk_addon/ ~/bdk/addons/bdk_addon
+```
+
 2. In the BDK, in the `Get Extensions` tab, click the `Repositories` button in the top right.
 3. Press the `+` button and select `Add Local Repository`.
 4. For the `Name`, enter `BDK` (optional).

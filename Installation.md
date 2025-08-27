@@ -13,8 +13,8 @@ This page will guide you through the basic setup steps in order to start using t
 3. Navigate to the `Get Extensions` tab.
 4. Search for the `Unreal PSK/PSA (.psk/psa)` extension and install it.
 
-### Installing the BDK Add-on
-There are two ways to install the BDK add-on. The recommended way is to install from disk using the archive found in the latest release. The other is intended for power users familiar with Git that want to be directly plugged into the latest development version.
+### Installing the Unreal BDK Add-on
+There are two ways to install the BDK add-on. The recommended simplest way is to install from disk using the archive found in the latest release. The other is intended for power users familiar with Git that want to be directly plugged into the latest development version.
 
 #### Option 1: Install from Disk (Recommended)
 1. Download the latest add-on archive (i.e., `bdk_addon-<...>.zip`) from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest).

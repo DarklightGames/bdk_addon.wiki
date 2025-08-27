@@ -14,14 +14,9 @@ This page will guide you through the basic setup steps in order to start using t
 4. Search for the `Unreal PSK/PSA (.psk/psa)` extension and install it.
 
 ### Installing the Unreal BDK Add-on
-There are two ways to install the BDK add-on. The recommended simplest way is to install from disk using the archive found in the latest release. The other is intended for power users familiar with Git that want to be directly plugged into the latest development version.
+There are two ways to install the BDK add-on, but since the add-on is still in an alpha development state, it is recommended to install it via a local Git repository. This is because the program is receiving frequent bug fixes and new features.
 
-#### Option 1: Install from Disk (Recommended)
-1. Download the latest add-on archive (i.e., `bdk_addon-<...>.zip`) from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest).
-2. Click the `v` icon in the top right of the `Get Extensions` tab and select `Install from Disk...`.
-3. Navigate to and select the add-on archive that you just downloaded and press `Install from Disk`.
-
-#### Option 2: Install from Git repository (Advanced users)
+#### Option 1: Install from Git repository (Recommended)
 1. Open a new `Command Prompt` in Administrator Mode and execute the following:
 
 ```
@@ -42,6 +37,11 @@ mklink /D bdk_addon C:\dev\bdk\repositories\bdk_addon\bdk_addon
 Now, when you want to get the latest development version of the add-on, you can simply do a `git pull` on the repository.
 
 After this, to update the add-on while running Blender, you can run the `Reload Scripts` operator. Alternatively, the next time you launch Blender, the latest add-on will be loaded.
+
+#### Option 2: Install from Disk (Not Recommended)
+1. Download the latest add-on archive (i.e., `bdk_addon-<...>.zip`) from the [latest release](https://github.com/DarklightGames/bdk_addon/releases/latest).
+2. Click the `v` icon in the top right of the `Get Extensions` tab and select `Install from Disk...`.
+3. Navigate to and select the add-on archive that you just downloaded and press `Install from Disk`.
 
 # Next Steps
 

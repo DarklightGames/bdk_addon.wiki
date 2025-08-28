@@ -9,18 +9,17 @@ This page will guide you through the basic setup steps in order to start using t
 1. Run a compatible version of Blender.
 2. Open the `Preferences` dialog by navigating to `Edit` > `Preferences...` or press <kbd>Ctrl</kbd>+<kbd>,</kbd>.
 3. Navigate to the `Get Extensions` tab.
-4. Search for the `Unreal PSK/PSA (.psk/psa)` extension and install it.
-5. Click the `Repositories` button in the top right.
-6. Press the `+` button and select `Add Remote Repository`.
-7. For the `URL`, enter:
+4. Click the `Repositories` button in the top right.
+5. Press the `+` button and select `Add Remote Repository`.
+6. For the `URL`, enter:
 
 ```
 https://raw.githubusercontent.com/DarklightGames/bdk_extension_repository/refs/heads/main/index.json
 ```
 
-8. Click `Create`.
-9. Navigate to the `Add-ons` tab.
-10. Locate the `Unreal BDK` add-on in the list and check the checkbox to enable the add-on.
+7. Click `Create`.
+8. Search for the `Unreal PSK/PSA` extension and install it.
+9. Search for the `Unreal BDK` extension and install it.
 
 # Next Steps
 

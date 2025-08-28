@@ -20,7 +20,7 @@ Before continuing, make sure you have an adequate amount of disk space free on t
 3. Click the `Scan` button.
 4. Click the `Build Assets` button.
 
-Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built.
+Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built. If any of the the packages change, they will be flagged for rebuild, making it easy to keep the game and BDK assets in sync.
 
 # Using Repository Assets
 

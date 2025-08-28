@@ -9,6 +9,23 @@ The repository management tools in the add-on's preferences give you the ability
 4. Click the folder button next to `Game Directory` and navigate to the root directory of your Unreal 1 or 2 game (i.e., the parent folder of the game's `System` folder).
 5. If you are creating a repository for a mod (e.g., a total conversion mod like Darkest Hour: Europe '44-'45), input the name of the mod folder under `Mod`. (i.e., `DarkestHour`, `MareNostrum`).
 
+# Build Assets
+
+Building the assets is the final step to getting your game's assets into Blender.
+
+Before continuing, make sure you have an adequate amount of disk space free on the drive that your game folder is located.
+
+1. Navigate to the `Unreal BDK` add-on preferences.
+2. Select the repository for which you want to build assets.
+3. Click the `Scan` button.
+4. Click the `Build Assets` button.
+
+Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built.
+
+# Using Repository Assets
+
+To view and use the newly built assets, open an `Asset Browser` editor in Blender. You can then drag & drop the assets into your scene!
+
 # Repository Rules
 Some packages can be excluded from the asset building process. For example, map packages, audio packages etc. You can exclude these packages using "rules".
 
@@ -34,20 +51,3 @@ In this example, we will make sure that all `*.rom` files are still built, but s
 5. Click `OK`.
 
 When built, these assets will now be outside of the common asset pool, but will be stored in the `<GameDirectory>/.bdk/<RepositoryId>/maps` folder.
-
-# Build Assets
-
-Building the assets is the final step to getting your game's assets into Blender.
-
-Before continuing, make sure you have an adequate amount of disk space free on the drive that your game folder is located.
-
-1. Navigate to the `Unreal BDK` add-on preferences.
-2. Select the repository for which you want to build assets.
-3. Click the `Scan` button.
-4. Click the `Build Assets` button.
-
-Note that this process can take quite a while depending on your computer specs and the number and size of the packages that need to be built.
-
-# Using Repository Assets
-
-To view and use the newly built assets, open an `Asset Browser` editor in Blender. You can then drag & drop the assets into your scene!

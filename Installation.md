@@ -2,7 +2,7 @@ This page will guide you through the basic setup steps in order to start using t
 
 # Prerequisites
 * Windows 10+ or Linux
-* Blender 4.5+
+* [Blender](https://www.blender.org/) 4.5+
 
 # Instructions
 

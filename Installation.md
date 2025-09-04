@@ -4,6 +4,10 @@ This page will guide you through the basic setup steps in order to start using t
 * Windows 10+ or Linux
 * [Blender](https://www.blender.org/) 4.5+
 
+# Video Instructions
+
+The video demonstrating these instructions can be found [here](https://www.youtube.com/watch?v=4LlE1-aWEkg).
+
 # Instructions
 
 1. Run a compatible version of Blender.
